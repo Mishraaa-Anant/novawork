@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konark Sun Temple - NovaWork</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .back-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .temple-title {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .temple-subtitle {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .sketchfab-embed-wrapper {
+            margin: 30px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .sketchfab-embed-wrapper iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        .temple-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .info-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .temple-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+            margin-top: 30px;
+            padding: 30px;
+            background: linear-gradient(45deg, #f8f9fa, #fff);
+            border-radius: 15px;
+            box-shadow: inset 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #ffd700, #ffed4a);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .temple-title {
+                font-size: 2.5rem;
+            }
+
+            .content-section {
+                padding: 25px 20px;
+            }
+
+            .temple-info {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .sketchfab-embed-wrapper iframe {
+                height: 300px;
+            }
+
+            .back-btn {
+                position: static;
+                margin: 20px auto;
+                display: block;
+                width: fit-content;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .temple-title {
+                font-size: 2rem;
+            }
+
+            .sketchfab-embed-wrapper iframe {
+                height: 250px;
+            }
+
+            .content-section {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-btn">← Back to Home</a>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="temple-title">Konark Sun Temple</h1>
+            <p class="temple-subtitle">The Magnificent Temple of Wheels - UNESCO World Heritage Site</p>
+        </header>
+
+        <section class="content-section">
+            <div class="sketchfab-embed-wrapper">
+                <iframe title="Temple of Wheels" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/71737ff991af4b2ab15e425cabed67ac/embed"></iframe>
+                <p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;">
+                    <a href="https://sketchfab.com/3d-models/temple-of-wheels-71737ff991af4b2ab15e425cabed67ac?utm_medium=embed&utm_campaign=share-popup&utm_content=71737ff991af4b2ab15e425cabed67ac" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">Temple of Wheels</a> by <a href="https://sketchfab.com/anant20042003?utm_medium=embed&utm_campaign=share-popup&utm_content=71737ff991af4b2ab15e425cabed67ac" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">anant20042003</a> on <a href="https://sketchfab.com?utm_medium=embed&utm_campaign=share-popup&utm_content=71737ff991af4b2ab15e425cabed67ac" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a>
+                </p>
+            </div>
+
+            <div class="temple-info">
+                <div class="info-box">
+                    <h3 class="info-title">Historical Facts</h3>
+                    <ul style="line-height: 1.8; color: #666;">
+                        <li><strong>Built:</strong> 13th Century (around 1250 CE)</li>
+                        <li><strong>Dynasty:</strong> Eastern Ganga Dynasty</li>
+                        <li><strong>Ruler:</strong> King Narasimhadeva I</li>
+                        <li><strong>Location:</strong> Konark, Odisha, India</li>
+                        <li><strong>Status:</strong> UNESCO World Heritage Site</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3 class="info-title">Architectural Marvel</h3>
+                    <ul style="line-height: 1.8; color: #666;">
+                        <li><strong>Design:</strong> Gigantic Stone Chariot</li>
+                        <li><strong>Wheels:</strong> 24 Carved Wheels (10 ft diameter)</li>
+                        <li><strong>Horses:</strong> 7 Stone Horses</li>
+                        <li><strong>Style:</strong> Kalinga Architecture</li>
+                        <li><strong>Height:</strong> Originally 200+ feet</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="temple-description">
+                <h3 style="color: #2c3e50; margin-bottom: 20px; font-size: 1.8rem;">About Konark Sun Temple</h3>
+                
+                <p>The <span class="highlight">Konark Sun Temple</span>, also known as the "Black Pagoda," is a magnificent 13th-century temple dedicated to the Hindu Sun God Surya. This architectural masterpiece stands as a testament to the incredible craftsmanship of ancient Indian artisans and represents the pinnacle of Kalinga architecture.</p>
+                
+                <p>Built during the reign of <span class="highlight">King Narasimhadeva I</span> of the Eastern Ganga Dynasty around 1250 CE, the temple is designed in the shape of a gigantic chariot with 24 elaborately carved wheels, each about 10 feet in diameter, and is pulled by seven horses. This unique design symbolizes the cosmic journey of the Sun God across the heavens.</p>
+                
+                <p>The wheels of the temple are not merely decorative elements - they function as sophisticated <span class="highlight">sundials</span> that can accurately indicate time down to the minute. The spokes, beads, and other details of the wheels cast shadows that help determine the precise time of day, showcasing the advanced astronomical knowledge of ancient Indian scholars.</p>
+                
+                <p>The temple walls are adorned with exquisite sculptures depicting various aspects of life, including dancers, musicians, animals, mythological creatures, and erotic sculptures that represent the celebration of human life and spirituality. These carvings make it a treasure trove of ancient Indian art, culture, and philosophy.</p>
+                
+                <p>Today, although partially in ruins, the Konark Sun Temple continues to inspire visitors from around the world with its architectural brilliance and artistic splendor. It was designated as a <span class="highlight">UNESCO World Heritage Site</span> in 1984, recognizing its outstanding universal value to humanity.</p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Add loading animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.header, .content-section');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                setTimeout(() => {
+                    el.style.transition = 'all 0.8s ease-out';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, index * 300);
+            });
+        });
+    </script>
+</body>
+</html>

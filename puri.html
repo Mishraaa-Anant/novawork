@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jagannath Puri Temple - NovaWork</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .back-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .temple-title {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .temple-subtitle {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .sketchfab-embed-wrapper {
+            margin: 30px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .sketchfab-embed-wrapper iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        .temple-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 5px solid #4facfe;
+        }
+
+        .info-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .temple-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+            margin-top: 30px;
+            padding: 30px;
+            background: linear-gradient(45deg, #f8f9fa, #fff);
+            border-radius: 15px;
+            box-shadow: inset 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #4facfe, #00f2fe);
+            color: white;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .festival-box {
+            background: linear-gradient(45deg, #ffb347, #ffcc5c);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 30px;
+            border: 2px solid #ff9500;
+        }
+
+        .festival-title {
+            font-size: 1.6rem;
+            color: #8b4513;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .temple-title {
+                font-size: 2.5rem;
+            }
+
+            .content-section {
+                padding: 25px 20px;
+            }
+
+            .temple-info {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .sketchfab-embed-wrapper iframe {
+                height: 300px;
+            }
+
+            .back-btn {
+                position: static;
+                margin: 20px auto;
+                display: block;
+                width: fit-content;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .temple-title {
+                font-size: 2rem;
+            }
+
+            .sketchfab-embed-wrapper iframe {
+                height: 250px;
+            }
+
+            .content-section {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-btn">← Back to Home</a>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="temple-title">Jagannath Puri Temple</h1>
+            <p class="temple-subtitle">The Sacred Abode of Lord Jagannath - Char Dham Pilgrimage</p>
+        </header>
+
+        <section class="content-section">
+            <div class="sketchfab-embed-wrapper">
+                <iframe title="Jaganath Puri Temple Model" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/c01040eb7a414084bda1c967c93bfbcc/embed"></iframe>
+                <p style="font-size: 13px; font-weight: normal; margin: 5px; color: #4A4A4A;">
+                    <a href="https://sketchfab.com/3d-models/jaganath-puri-temple-model-c01040eb7a414084bda1c967c93bfbcc?utm_medium=embed&utm_campaign=share-popup&utm_content=c01040eb7a414084bda1c967c93bfbcc" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">Jaganath Puri Temple Model</a> by <a href="https://sketchfab.com/anant20042003?utm_medium=embed&utm_campaign=share-popup&utm_content=c01040eb7a414084bda1c967c93bfbcc" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">anant20042003</a> on <a href="https://sketchfab.com?utm_medium=embed&utm_campaign=share-popup&utm_content=c01040eb7a414084bda1c967c93bfbcc" target="_blank" rel="nofollow" style="font-weight: bold; color: #1CAAD9;">Sketchfab</a>
+                </p>
+            </div>
+
+            <div class="temple-info">
+                <div class="info-box">
+                    <h3 class="info-title">Temple Facts</h3>
+                    <ul style="line-height: 1.8; color: #666;">
+                        <li><strong>Built:</strong> 12th Century</li>
+                        <li><strong>Builder:</strong> King Anantavarman Chodaganga Deva</li>
+                        <li><strong>Height:</strong> 214 feet (65 meters)</li>
+                        <li><strong>Deity:</strong> Lord Jagannath (Vishnu)</li>
+                        <li><strong>Pilgrimage:</strong> Part of Char Dham</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3 class="info-title">Special Features</h3>
+                    <ul style="line-height: 1.8; color: #666;">
+                        <li><strong>Architecture:</strong> Kalinga Style</li>
+                        <li><strong>Flag:</strong> Changes direction with wind</li>
+                        <li><strong>Kitchen:</strong> World's largest kitchen</li>
+                        <li><strong>Prasadam:</strong> Never falls short or goes waste</li>
+                        <li><strong>Entry:</strong> Open to all castes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="festival-box">
+                <h3 class="festival-title">🎭 Famous Rath Yatra Festival 🎭</h3>
+                <p style="text-align: center; color: #8b4513; font-size: 1.1rem; line-height: 1.6;">
+                    The annual Chariot Festival where Lord Jagannath, Balabhadra, and Subhadra are taken out in magnificent wooden chariots. Millions of devotees participate in this grand celebration that dates back centuries!
+                </p>
+            </div>
+
+            <div class="temple-description">
+                <h3 style="color: #2c3e50; margin-bottom: 20px; font-size: 1.8rem;">About Jagannath Puri Temple</h3>
+                
+                <p>The <span class="highlight">Jagannath Temple</span> in Puri is one of the most sacred Hindu temples and forms an integral part of the prestigious Char Dham pilgrimage circuit. Built in the 12th century by King Anantavarman Chodaganga Deva, this magnificent temple is dedicated to Lord Jagannath, a unique form of Lord Vishnu.</p>
+                
+                <p>Standing tall at <span class="highlight">214 feet</span>, the temple showcases the distinctive Kalinga style of architecture with its towering spire (shikhara) that can be seen from miles away. The temple is unique in many ways - it's one of the few temples where people of all castes and social backgrounds are welcome, embodying the true principles of equality and universal devotion.</p>
+                
+                <p>The temple is world-renowned for the annual <span class="highlight">Rath Yatra (Chariot Festival)</span>, where the deities Lord Jagannath, Balabhadra, and Subhadra are taken out in elaborate wooden chariots. This festival attracts millions of devotees from around the globe, making it one of the largest religious gatherings in the world.</p>
+                
+                <p>One of the most fascinating aspects of the temple is its <span class="highlight">legendary kitchen</span>, which is considered the world's largest kitchen. It prepares food for thousands of devotees daily using traditional methods that have remained unchanged for centuries. The prasadam (sacred food) is prepared in earthen pots using wood fires, and amazingly, it never falls short or goes to waste.</p>
+                
+                <p>The temple also holds several mysteries that continue to baffle scientists and visitors alike - the flag atop the temple always flies in the opposite direction to the wind, no bird or airplane flies above the temple, and the shadow of the main dome is never visible at any time of the day.</p>
+                
+                <p>For devotees, a pilgrimage to Puri is considered incomplete without visiting the temple and receiving the blessings of Lord Jagannath. The temple represents not just religious devotion, but also the rich cultural heritage and architectural brilliance of ancient India.</p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+      // Add loading animation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth fade-in animation for content sections
+            const sections = document.querySelectorAll('.content-section, .header');
+            sections.forEach((section, index) => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'all 0.6s ease';
+                
+                setTimeout(() => {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }, index * 200);
+            });
+
+            // Add hover effects to info boxes
+            const infoBoxes = document.querySelectorAll('.info-box');
+            infoBoxes.forEach(box => {
+                box.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                    this.style.boxShadow = '0 10px 25px rgba(0,0,0,0.15)';
+                });
+                
+                box.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = 'none';
+                });
+            });
+
+            // Festival box pulse animation
+            const festivalBox = document.querySelector('.festival-box');
+            if (festivalBox) {
+                setInterval(() => {
+                    festivalBox.style.transform = 'scale(1.02)';
+                    setTimeout(() => {
+                        festivalBox.style.transform = 'scale(1)';
+                    }, 200);
+                }, 3000);
+            }
+        });
+
+        // Parallax effect for background
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const parallax = document.body;
+            const speed = scrolled * 0.5;
+            
+            parallax.style.backgroundPosition = `center ${speed}px`;
+        });
+    </script>
+</body>
+</html>
